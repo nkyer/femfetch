@@ -132,7 +132,7 @@ enum { I_ART, I_USERHOST, I_OS, I_KERNEL, I_DEWMDS, I_UPTIME, I_PACKAGES, I_SHEL
 static const char *item_names[I_COUNT] = { "art", "userhost", "os", "kernel", "dewmds", "uptime", "packages",
                                            "shell", "terminal", "cpu", "gpu", "memory", "disk", "resolution",
                                            "swap", "battery", "localip" };
-#define DEFAULT_CFG "art userhost os kernel dewmds shell terminal cpu gpu\n"
+#define DEFAULT_CFG "art-shell userhost os dewmds shell terminal cpu gpu memory disk\n"
 #define DEFAULT_ASCII \
     "⠀⠀⠀⠀⠀⠀⢀⡴⢲⡄⠀⠀⠀⢀⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀\n" \
     "⠀⠀⠀⠀⠀⢀⡞⠀⠀⡇⠀⢀⡴⠋⠁⢸⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀\n" \
